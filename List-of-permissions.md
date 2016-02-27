@@ -1,5 +1,5 @@
-#### List of permissions for SuperCensor 3.1.1 BETA
-This list will be kept up-to-date.
+##### List of permissions for SuperCensor 3.1.1 BETA
+This will be kept up-to-date.
 
 Permission | Description
 ------------ | -------------
