@@ -23,7 +23,7 @@ Command | Description
 > **Note:** `Executor` is the player who runs the command.
 
 <br>
-#### SC CLEAR
+### SC CLEAR
 **Syntax:** `/sc clear <own/all/<playername> [-a]`<br>
 **Command aliases:** `/sc cc`, `/sc clear`, `/sc clearchat`
 
@@ -33,7 +33,7 @@ Command | Description
 <br>
 <br>
 <br>
-#### SC MUTE
+### SC MUTE
 **Syntax:** `/sc mute [-s] [<reason>]`<br>
 **Command aliases:** `/sc mc, /sc mute, /sc mutechat`
 
@@ -43,7 +43,7 @@ Command | Description
 <br>
 <br>
 <br>
-#### SC SELFMUTE
+### SC SELFMUTE
 **Syntax:** `/sc selfmute [<playername>]`<br>
 **Command aliases:** `/sc sm, /sc selfmute`
 
@@ -56,7 +56,7 @@ Command | Description
 <br>
 <br>
 <br>
-#### SC PPM (PenalityPoints Manager)
+### SC PPM (PenalityPoints Manager)
 **Syntax:** `/sc ppm <check/set> <player> [amount]`<br>
 **Command aliases:** `/sc pp, /sc ppm, /sc penalitypoints, /sc penalitypointsmanager`
 
@@ -71,7 +71,7 @@ Command | Description
 <br>
 <br>
 <br>
-#### SC RELOAD
+### SC RELOAD
 **Syntax:** `/sc reload`<br>
 **Command aliases:** `/sc rl, /sc reload`
 
@@ -79,7 +79,7 @@ Command | Description
 <br>
 <br>
 <br>
-#### SC INFO
+### SC INFO
 **Syntax:** `/sc info [-dev]`<br>
 **Command aliases:** `/sc info, /sc informations, /sc about, /sc author`
 
@@ -87,7 +87,7 @@ Command | Description
 <br>
 <br>
 <br>
-#### SC PERMS
+### SC PERMS
 **Syntax:** `/sc perms`<br>
 **Command aliases:** `/sc perms, /sc permissions`
 
