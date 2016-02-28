@@ -1,0 +1,3 @@
+Wiki's [Main Page](https://github.com/Wruczek/SuperCensor/wiki) | List of [Commands](https://github.com/Wruczek/SuperCensor/wiki/List-of-Commands) | List of [Permissions](https://github.com/Wruczek/SuperCensor/wiki/List-of-Permissions)
+
+[Bukkit Dev](http://dev.bukkit.org/bukkit-plugins/supercensor/) - compiled binaries<br>Report issue or bug on [GitHub](https://github.com/Wruczek/SuperCensor/issues) or [Bukkit Dev](http://dev.bukkit.org/bukkit-plugins/supercensor/)<br>Contribute and help [translating](http://goo.gl/EgVMOa) SuperCensor (thanks :heart:!)
