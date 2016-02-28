@@ -1,0 +1,94 @@
+##### List of permissions for SuperCensor 3.1.1 BETA
+This will be kept up-to-date.
+
+> **TIP:** You can use TAB for tab completion.
+
+![You can use TAB for tab completion](https://i.imgur.com/ivZLS8b.gif)
+
+> **Note:**
+> * `[]` means that the argument inside is optional.
+> * You can click on command to see full description, aliases and example usage.
+
+Command | Description
+------------ | -------------
+/supercensor (or /sc) | Shows help
+[/sc clear \<own/all/\<playername\> [-a]](#sc-clear) | Allows to clear your own / other players chat.
+[/sc mute [-s] [\<reason\>]](#sc-mute) | Enables or disables chat. You can use -s to hide message.
+[/sc selfmute [\<playername\>]](#sc-selfmute) | Allows to hide other players chat. Useful for Streamers and Youtubers.
+[/sc ppm \<check/set\> \<player\> [amount]](#sc-ppm) | PenalityPoints manager
+[/sc reload](#sc-reload) | Reloads the plugin
+[/sc info](#sc-info) | Shows informations about plugin
+[/sc perms](#sc-perms) | Shows list of permissions
+<br>
+> **Note:** `Executor` is the player who runs the command.
+
+<br>
+#### SC CLEAR
+**Syntax:** `/sc clear <own/all/<playername> [-a]`<br>
+**Command aliases:** `/sc cc`, `/sc clear`, `/sc clearchat`
+
+**Description:** Allows to clear your own / other players chat. You can use -a argument to clear chat anonymously.<br>You can clear console by typing `/sc cc own` in console
+
+**Example usage:**<br>`/sc cc Wruczek -a`<br>Clears chat of player named "Wruczek". Because of `-a` argument, name of Executor is hidden.
+<br>
+<br>
+<br>
+#### SC MUTE
+**Syntax:** `/sc mute [-s] [<reason>]`<br>
+**Command aliases:** `/sc mc, /sc mute, /sc mutechat`
+
+**Description:** Enables or disables chat. You can use `-s` argument to hide broadcast message.
+
+**Example usage:**<br>`/sc mc -s Chat has been muted because of spam.`<br>Mutes the chat. Because of `-s` argument, message about it is not broadcasted other to players.
+<br>
+<br>
+<br>
+#### SC SELFMUTE
+**Syntax:** `/sc selfmute [<playername>]`<br>
+**Command aliases:** `/sc sm, /sc selfmute`
+
+**Description:** Allows to hide other players chat. Useful for Streamers and Youtubers. Use `<playername>` parameter to toggle SelfMute on other players
+
+**Example usage:**<br>
+`/sc sm`<br>Toggles SelfMute on Executor. Executor will no longer receive chat from other players.
+
+`/sc sm Wruczek`<br>Toggles SelfMute on player named `Wruczek`. `Wruczek` will no longer receive chat from other players.
+<br>
+<br>
+<br>
+#### SC PPM (PenalityPoints Manager)
+**Syntax:** `/sc ppm <check/set> <player> [amount]`<br>
+**Command aliases:** `/sc pp, /sc ppm, /sc penalitypoints, /sc penalitypointsmanager`
+
+**Description:** Allows to manage and check amount of PenalityPoints. Every player receives appropriate amount of PenalityPoints after committing disallowed action like swearing or spamming. Amount of received PenalityPoints is configurable.
+
+**Example usage:**<br>
+`/sc ppm check`<br>Check amount of Executor's PenalityPoints.
+
+`/sc ppm check Wruczek`<br>Check `Wruczek`'s amount of PenalityPoints.
+
+`/sc ppm set Wruczek 10`<br>Sets `Wruczek`'s amount of PenalityPoints to `10`.
+<br>
+<br>
+<br>
+#### SC RELOAD
+**Syntax:** `/sc reload`<br>
+**Command aliases:** `/sc rl, /sc reload`
+
+**Description:** Reloads the plugin, all configuration and rules files.
+<br>
+<br>
+<br>
+#### SC INFO
+**Syntax:** `/sc info [-dev]`<br>
+**Command aliases:** `/sc info, /sc informations, /sc about, /sc author`
+
+**Description:** Shows informations about plugin and author. Gives a number of useful links. If AutoUpdater is enabled, this command indicates if current version is up-to-date.
+<br>
+<br>
+<br>
+#### SC PERMS
+**Syntax:** `/sc perms`<br>
+**Command aliases:** `/sc perms, /sc permissions`
+
+**Description:** Shows list of available permissions. You can find this list [here](https://github.com/Wruczek/SuperCensor/wiki/List-of-permissions) as well.
