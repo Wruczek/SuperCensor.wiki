@@ -29,7 +29,14 @@ Command | Description
 **Description:** Allows to clear your own / other players chat. You can use -a argument to clear chat anonymously.<br>You can clear console by typing `/sc cc own` in console
 
 **Example usage:**<br>`/sc cc Wruczek -a`<br>Clears chat of player named "Wruczek". Because of `-a` argument, name of Executor is hidden.
-<br>
+
+**Permissions related to this command:**<br>
+* `supercensor.clearchat.clearown` - Access to `/sc clear own` command<br>
+* `supercensor.clearchat.clearplayer` - Access to `/sc clear <playername>` command<br>
+* `supercensor.clearchat.clearall` - Access to `/sc clear all` command<br>
+* `supercensor.clearchat.exempt` - Players with this permission are exempted from `/sc clear <playername>` and `/sc clear all` commands - their chat will not be cleared.<br>
+* `supercensor.clearchat.anonymous` - Access to anonymous chat cleaning (`-a` argument)
+
 <br>
 <br>
 ### SC MUTE
@@ -39,7 +46,11 @@ Command | Description
 **Description:** Enables or disables chat. You can use `-s` argument to hide broadcast message.
 
 **Example usage:**<br>`/sc mc -s Chat has been muted because of spam.`<br>Mutes the chat. Because of `-s` argument, message about it is not broadcasted other to players.
-<br>
+
+**Permissions related to this command:**<br>
+* `supercensor.mutechat.toggle` - Access to `/sc mute` command<br>
+* `supercensor.mutechat.exempt` - Players with this permissions can write even on disabled chat.
+
 <br>
 <br>
 ### SC SELFMUTE
@@ -52,7 +63,12 @@ Command | Description
 `/sc sm`<br>Toggles SelfMute on Executor. Executor will no longer receive chat from other players.
 
 `/sc sm Wruczek`<br>Toggles SelfMute on player named `Wruczek`. `Wruczek` will no longer receive chat from other players.
-<br>
+
+**Permissions related to this command:**<br>
+* `supercensor.selfmute.toggle` - Access to `/sc selfmute` command<br>
+* `supercensor.selfmute.toggle.other` - Allows to block other players chat by /sc selfmute.<br>
+* `supercensor.selfmute.toggle.other.exempt` - 	Players with this permission cannot be SelfMuted by other administrators.
+
 <br>
 <br>
 ### SC PPM (PenalityPoints Manager)
@@ -67,7 +83,10 @@ Command | Description
 `/sc ppm check Wruczek`<br>Check `Wruczek`'s amount of PenalityPoints.
 
 `/sc ppm set Wruczek 10`<br>Sets `Wruczek`'s amount of PenalityPoints to `10`.
-<br>
+
+**Permissions related to this command:**<br>
+* `supercensor.ppm` - Access to `/sc ppm` command<br>
+
 <br>
 <br>
 ### SC RELOAD
@@ -75,7 +94,10 @@ Command | Description
 **Command aliases:** `/sc rl, /sc reload`
 
 **Description:** Reloads the plugin, all configuration and rules files.
-<br>
+
+**Permissions related to this command:**<br>
+* `supercensor.reload` - Access to `/sc reload` command
+
 <br>
 <br>
 ### SC INFO
@@ -83,7 +105,10 @@ Command | Description
 **Command aliases:** `/sc info, /sc informations, /sc about, /sc author`
 
 **Description:** Shows informations about plugin and author. Gives a number of useful links. If AutoUpdater is enabled, this command indicates if current version is up-to-date.
-<br>
+
+**Permissions related to this command:**<br>
+* `supercensor.info` - Access to `/sc info` command
+
 <br>
 <br>
 ### SC PERMS
@@ -91,3 +116,6 @@ Command | Description
 **Command aliases:** `/sc perms, /sc permissions`
 
 **Description:** Shows list of available permissions. You can find this list [here](https://github.com/Wruczek/SuperCensor/wiki/List-of-permissions) as well.
+
+**Permissions related to this command:**<br>
+* none.
