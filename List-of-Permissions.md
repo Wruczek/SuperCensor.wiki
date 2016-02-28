@@ -15,7 +15,7 @@ supercensor.mutechat.toggle | Access to /sc mute command
 supercensor.mutechat.exempt | Allow to write when chat is disabled
 supercensor.selfmute.toggle | Access to /sc selfmute
 supercensor.selfmute.toggle.other | Allows to block other players chat by /sc selfmute <playername>
-supercensor.selfmute.toggle.other.exempt | Players with this permission cannot be selfmuted using /sc selfmute <playername> command
+supercensor.selfmute.toggle.other.exempt | Players with this permission cannot be SelfMuted by other administrator.
 supercensor.ppm | Access to PenalityPoints manager (/sc ppm)
 supercensor.bypass.slowmode | Exempts from chat SlowMode
 supercensor.bypass.wordlist | Exempts from Wordlist
