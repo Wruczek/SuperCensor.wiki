@@ -1,13 +1,12 @@
 ##### List of permissions for SuperCensor 3.1.1 BETA
-This will be kept up-to-date.
+This will be kept up-to-date.<br><br>
 
 > **TIP:** You can use TAB for tab completion.
 
-![You can use TAB for tab completion](https://i.imgur.com/ivZLS8b.gif)
-
+![You can use TAB for tab completion](https://i.imgur.com/ivZLS8b.gif)<br><br>
 > **Note:**
 > * `[]` means that the argument inside is optional.
-> * You can click on command to see full description, aliases and example usage.
+> * You can click on command to see full description, aliases and example usage.<br><br>
 
 Command | Description
 ------------ | -------------
@@ -22,7 +21,6 @@ Command | Description
 <br>
 > **Note:** `Executor` is the player who runs the command.
 
-<br>
 ### SC CLEAR
 **Syntax:** `/sc clear <own/all/<playername> [-a]`<br>
 **Command aliases:** `/sc cc`, `/sc clear`, `/sc clearchat`
