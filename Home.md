@@ -2,6 +2,8 @@
 
 ##### This wiki explains installation and configuration of SuperCensor.
 
+#### This wiki is not finished yet.
+
 Currently I'm looking for collaborators who can help me writing this wiki and for translators, who can help translating SuperCensor and this wiki into their own language.
 
 Table of Contents:
