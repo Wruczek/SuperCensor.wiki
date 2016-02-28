@@ -41,7 +41,7 @@ Command | Description
 <br>
 ### SC MUTE
 **Syntax:** `/sc mute [-s] [<reason>]`<br>
-**Command aliases:** `/sc mc, /sc mute, /sc mutechat`
+**Command aliases:** `/sc mc`, `/sc mute`, `/sc mutechat`
 
 **Description:** Enables or disables chat. You can use `-s` argument to hide broadcast message.
 
@@ -55,7 +55,7 @@ Command | Description
 <br>
 ### SC SELFMUTE
 **Syntax:** `/sc selfmute [<playername>]`<br>
-**Command aliases:** `/sc sm, /sc selfmute`
+**Command aliases:** `/sc sm`, `/sc selfmute`
 
 **Description:** Allows to hide other players chat. Useful for Streamers and Youtubers. Use `<playername>` parameter to toggle SelfMute on other players
 
@@ -73,7 +73,7 @@ Command | Description
 <br>
 ### SC PPM (PenalityPoints Manager)
 **Syntax:** `/sc ppm <check/set> <player> [amount]`<br>
-**Command aliases:** `/sc pp, /sc ppm, /sc penalitypoints, /sc penalitypointsmanager`
+**Command aliases:** `/sc pp`, `/sc ppm`, `/sc penalitypoints`, `/sc penalitypointsmanager`
 
 **Description:** Allows to manage and check amount of PenalityPoints. Every player receives appropriate amount of PenalityPoints after committing disallowed action like swearing or spamming. Amount of received PenalityPoints is configurable.
 
@@ -91,7 +91,7 @@ Command | Description
 <br>
 ### SC RELOAD
 **Syntax:** `/sc reload`<br>
-**Command aliases:** `/sc rl, /sc reload`
+**Command aliases:** `/sc rl`, `/sc reload`
 
 **Description:** Reloads the plugin, all configuration and rules files.
 
@@ -102,7 +102,7 @@ Command | Description
 <br>
 ### SC INFO
 **Syntax:** `/sc info [-dev]`<br>
-**Command aliases:** `/sc info, /sc informations, /sc about, /sc author`
+**Command aliases:** `/sc info`, `/sc informations`, `/sc about`, `/sc author`
 
 **Description:** Shows informations about plugin and author. Gives a number of useful links. If AutoUpdater is enabled, this command indicates if current version is up-to-date.
 
@@ -113,7 +113,7 @@ Command | Description
 <br>
 ### SC PERMS
 **Syntax:** `/sc perms`<br>
-**Command aliases:** `/sc perms, /sc permissions`
+**Command aliases:** `/sc perms`, `/sc permissions`
 
 **Description:** Shows list of available permissions. You can find this list [here](https://github.com/Wruczek/SuperCensor/wiki/List-of-permissions) as well.
 
