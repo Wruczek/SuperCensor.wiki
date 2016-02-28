@@ -15,7 +15,7 @@ Command | Description
 [/sc clear \<own/all/\<playername\> [-a]](#sc-clear) | Allows to clear your own / other players chat.
 [/sc mute [-s] [\<reason\>]](#sc-mute) | Enables or disables chat. You can use -s to hide message.
 [/sc selfmute [\<playername\>]](#sc-selfmute) | Allows to hide other players chat. Useful for Streamers and Youtubers.
-[/sc ppm \<check/set\> \<player\> [amount]](#sc-ppm) | PenalityPoints manager
+[/sc ppm \<check/set\> \<player\> [amount]](#sc-ppm-penalitypoints-manager) | PenalityPoints manager
 [/sc reload](#sc-reload) | Reloads the plugin
 [/sc info](#sc-info) | Shows informations about plugin
 [/sc perms](#sc-perms) | Shows list of permissions
