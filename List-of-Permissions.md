@@ -9,7 +9,7 @@ supercensor.info | Access to /sc info command
 supercensor.clearchat.clearown | Access to /sc clear own command
 supercensor.clearchat.clearplayer | Access to /sc clear \<playername\> command
 supercensor.clearchat.clearall | Access to /sc clear all command
-supercensor.clearchat.exempt | Players with this permission are exempted from `/sc clear <playername>` and `/sc clear all` commands
+supercensor.clearchat.exempt | Players with this permission are exempted from `/sc clear <playername>` and `/sc clear all` commands - their chat will not be cleared.
 supercensor.clearchat.anonymous | Access to anonymous chat cleaning (-a argument)
 supercensor.mutechat.toggle | Access to /sc mute command
 supercensor.mutechat.exempt | Allow to write when chat is disabled
