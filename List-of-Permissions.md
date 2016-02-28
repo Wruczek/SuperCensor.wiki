@@ -7,7 +7,7 @@ Permission | Description
 supercensor.reload | Access to /sc reload command
 supercensor.info | Access to /sc info command
 supercensor.clearchat.clearown | Access to /sc clear own command
-supercensor.clearchat.clearplayer | Access to /sc clear <playername> command
+supercensor.clearchat.clearplayer | Access to /sc clear \<playername\> command
 supercensor.clearchat.clearall | Access to /sc clear all command
 supercensor.clearchat.exempt | Players with this permission will not have chat cleaned
 supercensor.clearchat.anonymous | Access to anonymous chat cleaning (-a argument)
