@@ -4,6 +4,7 @@ This will be kept up-to-date.
 
 Permission | Description
 ------------ | -------------
+supercensor.basicadmin | Administrative permission for less important things like updater notifications and /screport command
 supercensor.reload | Access to /sc reload command
 supercensor.info | Access to /sc info command
 supercensor.clearchat.clearown | Access to /sc clear own command
