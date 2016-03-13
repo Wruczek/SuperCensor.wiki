@@ -19,6 +19,7 @@ Command | Description
 [/sc reload](#sc-reload) | Reloads the plugin
 [/sc info](#sc-info) | Shows informations about plugin
 [/sc perms](#sc-perms) | Shows list of permissions
+[/screport](#screport) | Makes new paste with latest error for easy error reporting
 <br>
 > **Note:** `Executor` is the player who runs the command.
 
@@ -119,3 +120,14 @@ Command | Description
 
 **Permissions related to this command:**<br>
 * none.
+
+<br>
+<br>
+### SCREPORT
+**Syntax:** `/screport`<br>
+**Command aliases:** `/screport`
+
+**Description:** Sends last plugin error to [HasteBin](http://hastebin.com/) and returns url to uploaded paste for easy error reporting. After getting link with error report, please [create new ticket](http://dev.bukkit.org/bukkit-plugins/supercensor/tickets/) on DevBukkit page.
+
+**Permissions related to this command:**<br>
+* `supercensor.basicadmin` - Access to `/screport` command
