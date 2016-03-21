@@ -14,3 +14,4 @@ Table of Contents:
   * 3.2 [List of Permissions](https://github.com/Wruczek/SuperCensor/wiki/List-of-permissions)
 * 4. [Configuration](https://github.com/Wruczek/SuperCensor/wiki/4.-Configuration)
 * [Become collaborator or translator](https://github.com/Wruczek/SuperCensor/wiki/Become-collaborator-or-translator) and support this project for free
+* [WordlistUpdater](https://github.com/Wruczek/SuperCensor/wiki/WordlistUpdater) documentation
