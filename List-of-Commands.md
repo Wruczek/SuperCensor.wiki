@@ -1,4 +1,4 @@
-##### List of permissions for SuperCensor 3.0
+##### List of commands for SuperCensor 3.0
 This will be kept up-to-date.
 ##### Click [here](http://dev.bukkit.org/bukkit-plugins/supercensor/files/35-super-censor-v2-8/#w-commands-and-permissions) for command and permissions for SuperCensor 2.*<br><br>
 
