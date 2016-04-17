@@ -12,13 +12,14 @@ This will be kept up-to-date.
 Command | Description
 ------------ | -------------
 /supercensor (or /sc) | Shows help
-[/sc clear \<own/all/\<playername\> [-a]](#sc-clear) | Allows to clear your own / other players chat.
-[/sc mute [-s] [\<reason\>]](#sc-mute) | Enables or disables chat. You can use -s to hide message.
-[/sc selfmute [\<playername\>]](#sc-selfmute) | Allows to hide other players chat. Useful for Streamers and Youtubers.
+[/sc clear \<own/all/\<playername\> [-a]](#sc-clear) | Allows to clear your own / other players chat
+[/sc mute [-s] [\<reason\>]](#sc-mute) | Enables or disables chat. You can use -s to hide message
+[/sc selfmute [\<playername\>]](#sc-selfmute) | Allows to hide other players chat. Useful for Streamers and Youtubers
 [/sc ppm \<check/set\> \<player\> [amount]](#sc-ppm-penalitypoints-manager) | PenalityPoints manager
 [/sc reload](#sc-reload) | Reloads the plugin
 [/sc info](#sc-info) | Shows informations about plugin
 [/sc perms](#sc-perms) | Shows list of permissions
+[/sc setlang <language code>](#sc-setlang) | Allows to change plugin language on the fly
 [/screport](#screport) | Makes new paste with latest error for easy error reporting
 <br>
 > **Note:** `Executor` is the player who runs the command.
@@ -122,7 +123,8 @@ Command | Description
 * none.
 
 <br>
-<br>### SC SETLANG
+<br>
+### SC SETLANG
 **Syntax:** `/sc setlang <language code>`<br>
 **Command aliases:** `/sc setlang`, `/sc sl`
 
