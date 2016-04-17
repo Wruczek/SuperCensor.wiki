@@ -1,8 +1,9 @@
 ##### List of commands for SuperCensor 3.0
 ##### Click [here](http://dev.bukkit.org/bukkit-plugins/supercensor/files/35-super-censor-v2-8/#w-commands-and-permissions) for command and permissions for SuperCensor 2.*
-<br>
+
 This will be kept up-to-date.
 <br>
+
 > **TIP:** You can use TAB for tab completion.
 
 ![You can use TAB for tab completion](https://i.imgur.com/ivZLS8b.gif)<br><br>
