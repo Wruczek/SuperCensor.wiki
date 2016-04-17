@@ -122,6 +122,16 @@ Command | Description
 * none.
 
 <br>
+<br>### SC SETLANG
+**Syntax:** `/sc setlang <language code>`<br>
+**Command aliases:** `/sc setlang`, `/sc sl`
+
+**Description:** Allows to change plugin language on the fly. Useful after installation. Please use language code (EN, DE, PL, RU) instead of the full language name. You can use `/sc setlang` command without argument to see available languages.
+
+**Permissions related to this command:**<br>
+* `supercensor.basicadmin` - Access to `/sc setlang` command
+
+<br>
 <br>
 ### SCREPORT
 **Syntax:** `/screport`<br>
