@@ -21,7 +21,7 @@ Command | Description
 [/sc reload](#sc-reload) | Reloads the plugin
 [/sc info](#sc-info) | Shows informations about plugin
 [/sc perms](#sc-perms) | Shows list of permissions
-[/sc setlang <language code>](#sc-setlang) | Allows to change plugin language on the fly
+[/sc setlang \<language code\>](#sc-setlang) | Allows to change plugin language on the fly
 [/screport](#screport) | Makes new paste with latest error for easy error reporting
 <br>
 > **Note:** `Executor` is the player who runs the command.
