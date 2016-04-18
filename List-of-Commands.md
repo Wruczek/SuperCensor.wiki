@@ -106,7 +106,7 @@ Command | Description
 <br>
 ### SC INFO
 **Syntax:** `/sc info [-dev]`<br>
-**Command aliases:** `/sc info`, `/sc informations`, `/sc about`, `/sc author`
+**Command aliases:** `/sc info`, `/sc informations`, `/sc about`, `/sc author`, `/sc version`
 
 **Description:** Shows informations about plugin and author. Gives a number of useful links. If AutoUpdater is enabled, this command indicates if current version is up-to-date.
 
